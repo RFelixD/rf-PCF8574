@@ -1,4 +1,4 @@
-version: "0.1.1"
+version: "0.1.2"
 description: "Easy to use library driver for PCF8574 I2C GPIO expander for ESP-IDF"
 license: "MIT"
 url: "https://github.com/RFelixD"

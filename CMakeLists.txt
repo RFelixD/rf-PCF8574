@@ -12,5 +12,4 @@ idf_component_register(
         "include"
     REQUIRES
         esp_driver_i2c
-        esp_log
 )

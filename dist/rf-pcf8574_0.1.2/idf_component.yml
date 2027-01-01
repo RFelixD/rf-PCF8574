@@ -1,0 +1,15 @@
+version: 0.1.2
+description: Easy to use library driver for PCF8574 I2C GPIO expander for 
+  ESP-IDF
+license: MIT
+tags:
+- PCF8574
+dependencies:
+  idf: '>=5.3.0'
+files:
+  exclude:
+  - build/**
+  - .vscode/**
+  - .git/**
+url: https://github.com/RFelixD
+repository: https://github.com/RFelixD/rf-PCF8574
