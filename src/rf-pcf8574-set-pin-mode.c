@@ -1,6 +1,6 @@
 #include <stdint.h>
 #include "driver/i2c_master.h"
-#include "rf-pcf8574.h"
+#include "rf-PCF8574.h"
 
 pcf8574_response_t pcf8574_set_pin_mode(uint8_t pin, uint8_t mode){
     pcf8574_response_t response_value;

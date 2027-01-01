@@ -1,6 +1,6 @@
 #include <stdint.h>
 #include "driver/i2c_master.h"
-#include "rf-pcf8574.h"
+#include "rf-PCF8574.h"
  
 i2c_master_dev_handle_t  pcf8574_handler[8];
 uint8_t pcf8574_pin_arr_temp = 0x00;

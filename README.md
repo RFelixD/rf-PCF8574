@@ -152,4 +152,4 @@ operations.
 | `pcf8574_dump_all_modules()` | Attempts to read addresses `0x20`-`0x27`. |
 
 For parameter ranges, return values, and additional details, see
-[`main/rf-PCF8574.h`](main/rf-PCF8574.h).
+[`include/rf-PCF8574.h`](include/rf-PCF8574.h).

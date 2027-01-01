@@ -1,6 +1,6 @@
 #include <stdint.h>
 #include "driver/i2c_master.h"
-#include "rf-pcf8574.h"
+#include "rf-PCF8574.h"
 
 pcf8574_response_t pcf8574_write_module(uint8_t address, uint8_t binary_output){
     pcf8574_response_t response_value;

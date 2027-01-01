@@ -1,7 +1,7 @@
 #include <stdint.h>
 
 #include "esp_log.h"
-#include "rf-pcf8574.h"
+#include "rf-PCF8574.h"
 
 static const char *TAG = "PCF8574";
 

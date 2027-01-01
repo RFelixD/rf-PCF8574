@@ -2,7 +2,7 @@
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
 #include "driver/i2c_master.h"
-#include "rf-pcf8574.h"
+#include "rf-PCF8574.h"
 
 #define I2C_MASTER_PORT             I2C_NUM_0
 #define I2C_MASTER_SDA              GPIO_NUM_8

@@ -1,6 +1,6 @@
 #include <stdint.h>
 
-#include "rf-pcf8574.h"
+#include "rf-PCF8574.h"
 
 static pcf8574_response_t set_pin_polarity(uint8_t pin, uint8_t active_high)
 {

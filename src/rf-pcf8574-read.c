@@ -1,7 +1,7 @@
 #include <stdint.h>
 
 #include "driver/i2c_master.h"
-#include "rf-pcf8574.h"
+#include "rf-PCF8574.h"
 
 pcf8574_response_t pcf8574_read_module(uint8_t address)
 {
