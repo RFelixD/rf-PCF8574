@@ -1,0 +1,16 @@
+idf_component_register(
+    SRCS
+        "src/rf-pcf8574-active.c"
+        "src/rf-pcf8574-dump.c"
+        "src/rf-pcf8574-init.c"
+        "src/rf-pcf8574-read.c"
+        "src/rf-pcf8574-set-module-mode.c"
+        "src/rf-pcf8574-set-pin-mode.c"
+        "src/rf-pcf8574-write-module.c"
+        "src/rf-pcf8574-write.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        esp_driver_i2c
+        esp_log
+)
